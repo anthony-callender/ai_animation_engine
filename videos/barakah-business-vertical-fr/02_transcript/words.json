@@ -1,0 +1,998 @@
+{
+ "language": "fr",
+ "duration": 73.03,
+ "model": "elevenlabs-alignment (eleven_v4_turbo, fr)",
+ "words": [
+  {
+   "text": "Vous",
+   "start": 0.0,
+   "end": 0.14
+  },
+  {
+   "text": "cherchez",
+   "start": 0.16,
+   "end": 0.411
+  },
+  {
+   "text": "à",
+   "start": 0.434,
+   "end": 0.457
+  },
+  {
+   "text": "attirer",
+   "start": 0.48,
+   "end": 0.8
+  },
+  {
+   "text": "de",
+   "start": 0.88,
+   "end": 1.0
+  },
+  {
+   "text": "nouveaux",
+   "start": 1.04,
+   "end": 1.34
+  },
+  {
+   "text": "clients,",
+   "start": 1.36,
+   "end": 1.703
+  },
+  {
+   "text": "à",
+   "start": 1.749,
+   "end": 1.794
+  },
+  {
+   "text": "accroître",
+   "start": 1.84,
+   "end": 2.48
+  },
+  {
+   "text": "la",
+   "start": 2.52,
+   "end": 2.6
+  },
+  {
+   "text": "visibilité",
+   "start": 2.64,
+   "end": 3.16
+  },
+  {
+   "text": "de",
+   "start": 3.227,
+   "end": 3.36
+  },
+  {
+   "text": "votre",
+   "start": 3.44,
+   "end": 3.6
+  },
+  {
+   "text": "marque",
+   "start": 3.66,
+   "end": 3.973
+  },
+  {
+   "text": "et",
+   "start": 4.0,
+   "end": 4.16
+  },
+  {
+   "text": "à",
+   "start": 4.24,
+   "end": 4.28
+  },
+  {
+   "text": "avoir",
+   "start": 4.3,
+   "end": 4.533
+  },
+  {
+   "text": "un",
+   "start": 4.56,
+   "end": 4.667
+  },
+  {
+   "text": "réel",
+   "start": 4.72,
+   "end": 5.04
+  },
+  {
+   "text": "impact",
+   "start": 5.08,
+   "end": 5.413
+  },
+  {
+   "text": "dans",
+   "start": 5.48,
+   "end": 5.72
+  },
+  {
+   "text": "votre",
+   "start": 5.76,
+   "end": 6.0
+  },
+  {
+   "text": "communauté?",
+   "start": 6.02,
+   "end": 6.4
+  },
+  {
+   "text": "Bienvenue",
+   "start": 6.48,
+   "end": 7.369
+  },
+  {
+   "text": "chez",
+   "start": 7.417,
+   "end": 7.641
+  },
+  {
+   "text": "Barakah,",
+   "start": 7.681,
+   "end": 8.121
+  },
+  {
+   "text": "le",
+   "start": 8.201,
+   "end": 8.361
+  },
+  {
+   "text": "plus",
+   "start": 8.681,
+   "end": 8.921
+  },
+  {
+   "text": "grand",
+   "start": 8.961,
+   "end": 9.225
+  },
+  {
+   "text": "programme",
+   "start": 9.249,
+   "end": 9.595
+  },
+  {
+   "text": "de",
+   "start": 9.618,
+   "end": 9.681
+  },
+  {
+   "text": "fidélité",
+   "start": 9.721,
+   "end": 10.081
+  },
+  {
+   "text": "musulman",
+   "start": 10.121,
+   "end": 10.601
+  },
+  {
+   "text": "au",
+   "start": 10.681,
+   "end": 10.788
+  },
+  {
+   "text": "Québec,",
+   "start": 10.841,
+   "end": 11.081
+  },
+  {
+   "text": "qui",
+   "start": 11.161,
+   "end": 11.561
+  },
+  {
+   "text": "relie",
+   "start": 11.641,
+   "end": 11.828
+  },
+  {
+   "text": "les",
+   "start": 11.854,
+   "end": 11.961
+  },
+  {
+   "text": "commerces",
+   "start": 12.041,
+   "end": 12.334
+  },
+  {
+   "text": "locaux",
+   "start": 12.361,
+   "end": 12.681
+  },
+  {
+   "text": "à",
+   "start": 12.721,
+   "end": 12.761
+  },
+  {
+   "text": "notre",
+   "start": 12.841,
+   "end": 13.108
+  },
+  {
+   "text": "communauté",
+   "start": 13.134,
+   "end": 13.561
+  },
+  {
+   "text": "grandissante.",
+   "start": 13.621,
+   "end": 14.441
+  },
+  {
+   "text": "Des",
+   "start": 14.521,
+   "end": 15.094
+  },
+  {
+   "text": "restaurants",
+   "start": 15.174,
+   "end": 15.712
+  },
+  {
+   "text": "aux",
+   "start": 15.738,
+   "end": 15.814
+  },
+  {
+   "text": "commerces",
+   "start": 15.894,
+   "end": 16.187
+  },
+  {
+   "text": "de",
+   "start": 16.214,
+   "end": 16.267
+  },
+  {
+   "text": "détail,",
+   "start": 16.294,
+   "end": 16.694
+  },
+  {
+   "text": "en",
+   "start": 16.747,
+   "end": 16.854
+  },
+  {
+   "text": "passant",
+   "start": 17.094,
+   "end": 17.394
+  },
+  {
+   "text": "par",
+   "start": 17.414,
+   "end": 17.574
+  },
+  {
+   "text": "les",
+   "start": 17.614,
+   "end": 17.654
+  },
+  {
+   "text": "services",
+   "start": 17.734,
+   "end": 18.054
+  },
+  {
+   "text": "professionnels,",
+   "start": 18.074,
+   "end": 18.674
+  },
+  {
+   "text": "plus",
+   "start": 18.734,
+   "end": 19.254
+  },
+  {
+   "text": "de",
+   "start": 19.274,
+   "end": 19.314
+  },
+  {
+   "text": "150",
+   "start": 19.334,
+   "end": 19.654
+  },
+  {
+   "text": "entreprises",
+   "start": 19.674,
+   "end": 20.561
+  },
+  {
+   "text": "profitent",
+   "start": 20.614,
+   "end": 21.067
+  },
+  {
+   "text": "déjà",
+   "start": 21.094,
+   "end": 21.334
+  },
+  {
+   "text": "de",
+   "start": 21.374,
+   "end": 21.494
+  },
+  {
+   "text": "Barakah.",
+   "start": 21.574,
+   "end": 21.954
+  },
+  {
+   "text": "Offrez",
+   "start": 22.014,
+   "end": 22.724
+  },
+  {
+   "text": "simplement",
+   "start": 22.751,
+   "end": 23.288
+  },
+  {
+   "text": "un",
+   "start": 23.334,
+   "end": 23.425
+  },
+  {
+   "text": "rabais",
+   "start": 23.471,
+   "end": 23.738
+  },
+  {
+   "text": "exclusif,",
+   "start": 23.791,
+   "end": 24.371
+  },
+  {
+   "text": "et",
+   "start": 24.431,
+   "end": 24.591
+  },
+  {
+   "text": "nos",
+   "start": 24.911,
+   "end": 24.991
+  },
+  {
+   "text": "membres",
+   "start": 25.071,
+   "end": 25.373
+  },
+  {
+   "text": "pourront",
+   "start": 25.391,
+   "end": 25.711
+  },
+  {
+   "text": "découvrir",
+   "start": 25.751,
+   "end": 26.111
+  },
+  {
+   "text": "votre",
+   "start": 26.171,
+   "end": 26.431
+  },
+  {
+   "text": "entreprise,",
+   "start": 26.451,
+   "end": 26.983
+  },
+  {
+   "text": "visiter",
+   "start": 27.039,
+   "end": 27.711
+  },
+  {
+   "text": "votre",
+   "start": 27.751,
+   "end": 28.031
+  },
+  {
+   "text": "établissement",
+   "start": 28.051,
+   "end": 28.653
+  },
+  {
+   "text": "et",
+   "start": 28.677,
+   "end": 28.726
+  },
+  {
+   "text": "profiter",
+   "start": 28.751,
+   "end": 29.311
+  },
+  {
+   "text": "de",
+   "start": 29.351,
+   "end": 29.431
+  },
+  {
+   "text": "vos",
+   "start": 29.471,
+   "end": 29.631
+  },
+  {
+   "text": "offres.",
+   "start": 29.711,
+   "end": 30.031
+  },
+  {
+   "text": "C'est",
+   "start": 30.058,
+   "end": 30.751
+  },
+  {
+   "text": "GRATUIT",
+   "start": 30.831,
+   "end": 31.231
+  },
+  {
+   "text": "pour",
+   "start": 31.311,
+   "end": 31.391
+  },
+  {
+   "text": "les",
+   "start": 31.471,
+   "end": 31.551
+  },
+  {
+   "text": "entreprises",
+   "start": 31.671,
+   "end": 32.031
+  },
+  {
+   "text": "de",
+   "start": 32.071,
+   "end": 32.111
+  },
+  {
+   "text": "se",
+   "start": 32.191,
+   "end": 32.271
+  },
+  {
+   "text": "joindre",
+   "start": 32.351,
+   "end": 32.591
+  },
+  {
+   "text": "à",
+   "start": 32.631,
+   "end": 32.671
+  },
+  {
+   "text": "Barakah,",
+   "start": 32.751,
+   "end": 33.391
+  },
+  {
+   "text": "et",
+   "start": 33.431,
+   "end": 33.471
+  },
+  {
+   "text": "ça",
+   "start": 33.551,
+   "end": 33.631
+  },
+  {
+   "text": "ne",
+   "start": 33.671,
+   "end": 33.711
+  },
+  {
+   "text": "prend",
+   "start": 33.831,
+   "end": 33.951
+  },
+  {
+   "text": "qu'une",
+   "start": 34.031,
+   "end": 34.191
+  },
+  {
+   "text": "minute!",
+   "start": 34.271,
+   "end": 34.911
+  },
+  {
+   "text": "Rendez-vous",
+   "start": 35.151,
+   "end": 35.551
+  },
+  {
+   "text": "sur",
+   "start": 35.631,
+   "end": 35.711
+  },
+  {
+   "text": "notre",
+   "start": 35.791,
+   "end": 35.951
+  },
+  {
+   "text": "site",
+   "start": 36.031,
+   "end": 36.191
+  },
+  {
+   "text": "Web",
+   "start": 36.271,
+   "end": 36.511
+  },
+  {
+   "text": "et",
+   "start": 36.591,
+   "end": 36.671
+  },
+  {
+   "text": "inscrivez",
+   "start": 36.751,
+   "end": 37.178
+  },
+  {
+   "text": "votre",
+   "start": 37.204,
+   "end": 37.391
+  },
+  {
+   "text": "entreprise.",
+   "start": 37.711,
+   "end": 38.231
+  },
+  {
+   "text": "Une",
+   "start": 38.431,
+   "end": 38.591
+  },
+  {
+   "text": "fois",
+   "start": 38.631,
+   "end": 38.671
+  },
+  {
+   "text": "approuvé,",
+   "start": 38.751,
+   "end": 39.471
+  },
+  {
+   "text": "vous",
+   "start": 39.551,
+   "end": 39.631
+  },
+  {
+   "text": "pourrez",
+   "start": 39.711,
+   "end": 40.031
+  },
+  {
+   "text": "facilement",
+   "start": 40.111,
+   "end": 40.511
+  },
+  {
+   "text": "gérer",
+   "start": 40.591,
+   "end": 40.831
+  },
+  {
+   "text": "le",
+   "start": 40.871,
+   "end": 40.911
+  },
+  {
+   "text": "profil",
+   "start": 40.991,
+   "end": 41.311
+  },
+  {
+   "text": "de",
+   "start": 41.351,
+   "end": 41.391
+  },
+  {
+   "text": "votre",
+   "start": 41.431,
+   "end": 41.551
+  },
+  {
+   "text": "entreprise,",
+   "start": 41.631,
+   "end": 42.511
+  },
+  {
+   "text": "mettre",
+   "start": 42.591,
+   "end": 42.751
+  },
+  {
+   "text": "à",
+   "start": 42.831,
+   "end": 42.871
+  },
+  {
+   "text": "jour",
+   "start": 42.911,
+   "end": 43.071
+  },
+  {
+   "text": "vos",
+   "start": 43.191,
+   "end": 43.311
+  },
+  {
+   "text": "offres,",
+   "start": 43.431,
+   "end": 43.951
+  },
+  {
+   "text": "ajouter",
+   "start": 44.031,
+   "end": 44.431
+  },
+  {
+   "text": "plusieurs",
+   "start": 44.551,
+   "end": 44.831
+  },
+  {
+   "text": "rabais",
+   "start": 44.951,
+   "end": 45.471
+  },
+  {
+   "text": "et",
+   "start": 45.551,
+   "end": 45.631
+  },
+  {
+   "text": "téléverser",
+   "start": 45.671,
+   "end": 46.191
+  },
+  {
+   "text": "des",
+   "start": 46.271,
+   "end": 46.351
+  },
+  {
+   "text": "photos",
+   "start": 46.551,
+   "end": 46.751
+  },
+  {
+   "text": "pour",
+   "start": 46.831,
+   "end": 46.911
+  },
+  {
+   "text": "mettre",
+   "start": 46.951,
+   "end": 47.151
+  },
+  {
+   "text": "en",
+   "start": 47.191,
+   "end": 47.231
+  },
+  {
+   "text": "valeur",
+   "start": 47.311,
+   "end": 47.551
+  },
+  {
+   "text": "votre",
+   "start": 47.591,
+   "end": 47.791
+  },
+  {
+   "text": "entreprise",
+   "start": 48.071,
+   "end": 48.351
+  },
+  {
+   "text": "auprès",
+   "start": 48.431,
+   "end": 48.751
+  },
+  {
+   "text": "des",
+   "start": 48.791,
+   "end": 48.831
+  },
+  {
+   "text": "membres",
+   "start": 48.911,
+   "end": 49.151
+  },
+  {
+   "text": "de",
+   "start": 49.231,
+   "end": 49.271
+  },
+  {
+   "text": "Barakah.",
+   "start": 49.311,
+   "end": 50.168
+  },
+  {
+   "text": "Et",
+   "start": 50.208,
+   "end": 50.248
+  },
+  {
+   "text": "le",
+   "start": 50.328,
+   "end": 50.408
+  },
+  {
+   "text": "plus",
+   "start": 50.488,
+   "end": 50.568
+  },
+  {
+   "text": "beau",
+   "start": 50.648,
+   "end": 50.808
+  },
+  {
+   "text": "dans",
+   "start": 50.861,
+   "end": 50.968
+  },
+  {
+   "text": "tout",
+   "start": 51.048,
+   "end": 51.128
+  },
+  {
+   "text": "ça?",
+   "start": 51.208,
+   "end": 51.688
+  },
+  {
+   "text": "Vous",
+   "start": 51.768,
+   "end": 51.928
+  },
+  {
+   "text": "faites",
+   "start": 52.008,
+   "end": 52.248
+  },
+  {
+   "text": "une",
+   "start": 52.368,
+   "end": 52.488
+  },
+  {
+   "text": "différence!",
+   "start": 52.568,
+   "end": 53.608
+  },
+  {
+   "text": "Ce",
+   "start": 53.688,
+   "end": 53.768
+  },
+  {
+   "text": "programme",
+   "start": 53.848,
+   "end": 54.248
+  },
+  {
+   "text": "a",
+   "start": 54.288,
+   "end": 54.328
+  },
+  {
+   "text": "été",
+   "start": 54.408,
+   "end": 54.568
+  },
+  {
+   "text": "créé",
+   "start": 54.688,
+   "end": 54.888
+  },
+  {
+   "text": "par",
+   "start": 54.968,
+   "end": 55.048
+  },
+  {
+   "text": "le",
+   "start": 55.128,
+   "end": 55.208
+  },
+  {
+   "text": "Centre",
+   "start": 55.288,
+   "end": 55.528
+  },
+  {
+   "text": "CYD",
+   "start": 55.688,
+   "end": 56.408
+  },
+  {
+   "text": "pour",
+   "start": 56.728,
+   "end": 56.808
+  },
+  {
+   "text": "soutenir",
+   "start": 56.888,
+   "end": 57.208
+  },
+  {
+   "text": "les",
+   "start": 57.288,
+   "end": 57.368
+  },
+  {
+   "text": "programmes",
+   "start": 57.488,
+   "end": 57.768
+  },
+  {
+   "text": "jeunesse",
+   "start": 57.808,
+   "end": 58.248
+  },
+  {
+   "text": "et",
+   "start": 58.328,
+   "end": 58.368
+  },
+  {
+   "text": "les",
+   "start": 58.408,
+   "end": 58.488
+  },
+  {
+   "text": "initiatives",
+   "start": 58.568,
+   "end": 59.128
+  },
+  {
+   "text": "communautaires.",
+   "start": 59.208,
+   "end": 60.248
+  },
+  {
+   "text": "Ainsi,",
+   "start": 60.288,
+   "end": 60.968
+  },
+  {
+   "text": "tout",
+   "start": 61.048,
+   "end": 61.128
+  },
+  {
+   "text": "en",
+   "start": 61.208,
+   "end": 61.288
+  },
+  {
+   "text": "faisant",
+   "start": 61.341,
+   "end": 61.608
+  },
+  {
+   "text": "croître",
+   "start": 61.688,
+   "end": 62.008
+  },
+  {
+   "text": "votre",
+   "start": 62.061,
+   "end": 62.168
+  },
+  {
+   "text": "entreprise,",
+   "start": 62.248,
+   "end": 63.048
+  },
+  {
+   "text": "vous",
+   "start": 63.128,
+   "end": 63.208
+  },
+  {
+   "text": "investissez",
+   "start": 63.288,
+   "end": 63.928
+  },
+  {
+   "text": "aussi",
+   "start": 64.088,
+   "end": 64.328
+  },
+  {
+   "text": "dans",
+   "start": 64.368,
+   "end": 64.488
+  },
+  {
+   "text": "votre",
+   "start": 64.568,
+   "end": 64.728
+  },
+  {
+   "text": "communauté",
+   "start": 64.808,
+   "end": 65.288
+  },
+  {
+   "text": "locale.",
+   "start": 65.488,
+   "end": 66.182
+  },
+  {
+   "text": "Joignez-vous",
+   "start": 66.262,
+   "end": 66.822
+  },
+  {
+   "text": "à",
+   "start": 66.862,
+   "end": 66.902
+  },
+  {
+   "text": "Barakah.",
+   "start": 66.982,
+   "end": 67.862
+  },
+  {
+   "text": "Faites",
+   "start": 67.902,
+   "end": 68.102
+  },
+  {
+   "text": "croître",
+   "start": 68.182,
+   "end": 68.502
+  },
+  {
+   "text": "votre",
+   "start": 68.542,
+   "end": 68.742
+  },
+  {
+   "text": "entreprise.",
+   "start": 69.062,
+   "end": 69.702
+  },
+  {
+   "text": "Renforcez",
+   "start": 69.822,
+   "end": 70.342
+  },
+  {
+   "text": "notre",
+   "start": 70.422,
+   "end": 70.582
+  },
+  {
+   "text": "communauté.",
+   "start": 70.662,
+   "end": 71.702
+  },
+  {
+   "text": "Ensemble.",
+   "start": 71.822,
+   "end": 72.582
+  }
+ ],
+ "voice": "voice.mp3"
+}

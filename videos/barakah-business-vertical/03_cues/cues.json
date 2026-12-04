@@ -1,0 +1,1028 @@
+{
+ "meta": {
+  "duration": 62.0,
+  "voice": "../01_voice/voice.mp3",
+  "slug": "barakah-business-vertical",
+  "music": null,
+  "music_gain": 0.25
+ },
+ "cueList": [
+  {
+   "id": "cold",
+   "start": 0.0,
+   "end": 6.352,
+   "phraseEnd": 0.0,
+   "phrase": null,
+   "text": "",
+   "note": "Animated quiet restaurant + garage; hook headline.",
+   "score": 1.0,
+   "sfx": []
+  },
+  {
+   "id": "intro",
+   "start": 6.352,
+   "end": 12.939,
+   "phraseEnd": 7.999,
+   "phrase": "Welcome to Barakah, Quebec's",
+   "text": "Welcome to Barakah, Quebec's",
+   "note": "Logo reveal, then the real homepage scrolling.",
+   "score": 1.0,
+   "sfx": []
+  },
+  {
+   "id": "biz",
+   "start": 12.939,
+   "end": 20.311,
+   "phraseEnd": 14.194,
+   "phrase": "From restaurants and retail",
+   "text": "From restaurants and retail",
+   "note": "Real directory scroll, category chips, then the map zooms into the West Island.",
+   "score": 1.0,
+   "sfx": []
+  },
+  {
+   "id": "member",
+   "start": 20.311,
+   "end": 26.819,
+   "phraseEnd": 21.565,
+   "phrase": "Simply offer an exclusive",
+   "text": "Simply offer an exclusive",
+   "note": "Desktop: search \"grill\" → Al Quds Grill profile → discount → photos. Phone: B12 Burgers – Kirkland.",
+   "score": 1.0,
+   "sfx": []
+  },
+  {
+   "id": "join",
+   "start": 26.819,
+   "end": 34.112,
+   "phraseEnd": 27.996,
+   "phrase": "It's FREE for businesses",
+   "text": "It's FREE for businesses",
+   "note": "FREE · 1 minute; Join → Business → Apply As A Business → form (Juicy Burgers, not submitted).",
+   "score": 1.0,
+   "sfx": []
+  },
+  {
+   "id": "dash",
+   "start": 34.112,
+   "end": 43.549,
+   "phraseEnd": 35.289,
+   "phrase": "Once approved, you can",
+   "text": "Once approved, you can",
+   "note": "Partner sign-in + Approved; dashboard home, offers, photos (PLACEHOLDER: Suhail's walkthrough). Checklist.",
+   "score": 1.0,
+   "sfx": []
+  },
+  {
+   "id": "cyd",
+   "start": 43.549,
+   "end": 52.384,
+   "phraseEnd": 44.647,
+   "phrase": "And the best part?",
+   "text": "And the best part?",
+   "note": "You're making a difference; CYD Center (PLACEHOLDER: site illustration until real CYD photos).",
+   "score": 1.0,
+   "sfx": []
+  },
+  {
+   "id": "logos",
+   "start": 52.384,
+   "end": 56.854,
+   "phraseEnd": 53.246,
+   "phrase": "So, while you're growing",
+   "text": "So, while you're growing",
+   "note": "Scrolling partner logos (PLACEHOLDER: directory logos until Suhail sends his set).",
+   "score": 1.0,
+   "sfx": []
+  },
+  {
+   "id": "outro",
+   "start": 56.854,
+   "end": 62.0,
+   "phraseEnd": 58.187,
+   "phrase": "Join Barakah. Grow",
+   "text": "Join Barakah. Grow",
+   "note": "Logo, three-beat tagline, JoinBarakah.com, Sign Up as a Business.",
+   "score": 1.0,
+   "sfx": []
+  }
+ ],
+ "cues": {
+  "cold": {
+   "id": "cold",
+   "start": 0.0,
+   "end": 6.352,
+   "phraseEnd": 0.0,
+   "phrase": null,
+   "text": "",
+   "note": "Animated quiet restaurant + garage; hook headline.",
+   "score": 1.0,
+   "sfx": []
+  },
+  "intro": {
+   "id": "intro",
+   "start": 6.352,
+   "end": 12.939,
+   "phraseEnd": 7.999,
+   "phrase": "Welcome to Barakah, Quebec's",
+   "text": "Welcome to Barakah, Quebec's",
+   "note": "Logo reveal, then the real homepage scrolling.",
+   "score": 1.0,
+   "sfx": []
+  },
+  "biz": {
+   "id": "biz",
+   "start": 12.939,
+   "end": 20.311,
+   "phraseEnd": 14.194,
+   "phrase": "From restaurants and retail",
+   "text": "From restaurants and retail",
+   "note": "Real directory scroll, category chips, then the map zooms into the West Island.",
+   "score": 1.0,
+   "sfx": []
+  },
+  "member": {
+   "id": "member",
+   "start": 20.311,
+   "end": 26.819,
+   "phraseEnd": 21.565,
+   "phrase": "Simply offer an exclusive",
+   "text": "Simply offer an exclusive",
+   "note": "Desktop: search \"grill\" → Al Quds Grill profile → discount → photos. Phone: B12 Burgers – Kirkland.",
+   "score": 1.0,
+   "sfx": []
+  },
+  "join": {
+   "id": "join",
+   "start": 26.819,
+   "end": 34.112,
+   "phraseEnd": 27.996,
+   "phrase": "It's FREE for businesses",
+   "text": "It's FREE for businesses",
+   "note": "FREE · 1 minute; Join → Business → Apply As A Business → form (Juicy Burgers, not submitted).",
+   "score": 1.0,
+   "sfx": []
+  },
+  "dash": {
+   "id": "dash",
+   "start": 34.112,
+   "end": 43.549,
+   "phraseEnd": 35.289,
+   "phrase": "Once approved, you can",
+   "text": "Once approved, you can",
+   "note": "Partner sign-in + Approved; dashboard home, offers, photos (PLACEHOLDER: Suhail's walkthrough). Checklist.",
+   "score": 1.0,
+   "sfx": []
+  },
+  "cyd": {
+   "id": "cyd",
+   "start": 43.549,
+   "end": 52.384,
+   "phraseEnd": 44.647,
+   "phrase": "And the best part?",
+   "text": "And the best part?",
+   "note": "You're making a difference; CYD Center (PLACEHOLDER: site illustration until real CYD photos).",
+   "score": 1.0,
+   "sfx": []
+  },
+  "logos": {
+   "id": "logos",
+   "start": 52.384,
+   "end": 56.854,
+   "phraseEnd": 53.246,
+   "phrase": "So, while you're growing",
+   "text": "So, while you're growing",
+   "note": "Scrolling partner logos (PLACEHOLDER: directory logos until Suhail sends his set).",
+   "score": 1.0,
+   "sfx": []
+  },
+  "outro": {
+   "id": "outro",
+   "start": 56.854,
+   "end": 62.0,
+   "phraseEnd": 58.187,
+   "phrase": "Join Barakah. Grow",
+   "text": "Join Barakah. Grow",
+   "note": "Logo, three-beat tagline, JoinBarakah.com, Sign Up as a Business.",
+   "score": 1.0,
+   "sfx": []
+  }
+ },
+ "words": [
+  {
+   "text": "Looking",
+   "start": 0.0,
+   "end": 0.291
+  },
+  {
+   "text": "to",
+   "start": 0.314,
+   "end": 0.372
+  },
+  {
+   "text": "attract",
+   "start": 0.392,
+   "end": 0.737
+  },
+  {
+   "text": "new",
+   "start": 0.784,
+   "end": 0.915
+  },
+  {
+   "text": "customers,",
+   "start": 0.941,
+   "end": 1.882
+  },
+  {
+   "text": "increase",
+   "start": 2.078,
+   "end": 2.274
+  },
+  {
+   "text": "your",
+   "start": 2.353,
+   "end": 2.431
+  },
+  {
+   "text": "brand",
+   "start": 2.549,
+   "end": 2.666
+  },
+  {
+   "text": "visibility",
+   "start": 2.745,
+   "end": 3.372
+  },
+  {
+   "text": "and",
+   "start": 3.45,
+   "end": 3.529
+  },
+  {
+   "text": "make",
+   "start": 3.607,
+   "end": 3.686
+  },
+  {
+   "text": "a",
+   "start": 3.764,
+   "end": 3.921
+  },
+  {
+   "text": "meaningful",
+   "start": 4.078,
+   "end": 4.391
+  },
+  {
+   "text": "impact",
+   "start": 4.627,
+   "end": 4.862
+  },
+  {
+   "text": "in",
+   "start": 4.901,
+   "end": 4.94
+  },
+  {
+   "text": "your",
+   "start": 5.019,
+   "end": 5.097
+  },
+  {
+   "text": "community?",
+   "start": 5.568,
+   "end": 6.195
+  },
+  {
+   "text": "Welcome",
+   "start": 6.352,
+   "end": 6.509
+  },
+  {
+   "text": "to",
+   "start": 6.587,
+   "end": 6.666
+  },
+  {
+   "text": "Barakah,",
+   "start": 6.705,
+   "end": 7.528
+  },
+  {
+   "text": "Quebec's",
+   "start": 7.607,
+   "end": 7.999
+  },
+  {
+   "text": "largest",
+   "start": 8.116,
+   "end": 8.469
+  },
+  {
+   "text": "Muslim",
+   "start": 8.626,
+   "end": 8.783
+  },
+  {
+   "text": "loyalty",
+   "start": 8.861,
+   "end": 9.175
+  },
+  {
+   "text": "program,",
+   "start": 9.253,
+   "end": 9.998
+  },
+  {
+   "text": "connecting",
+   "start": 10.038,
+   "end": 10.43
+  },
+  {
+   "text": "local",
+   "start": 10.587,
+   "end": 10.743
+  },
+  {
+   "text": "businesses",
+   "start": 10.939,
+   "end": 11.292
+  },
+  {
+   "text": "with",
+   "start": 11.371,
+   "end": 11.449
+  },
+  {
+   "text": "our",
+   "start": 11.528,
+   "end": 11.606
+  },
+  {
+   "text": "growing",
+   "start": 11.645,
+   "end": 11.92
+  },
+  {
+   "text": "community.",
+   "start": 11.998,
+   "end": 12.9
+  },
+  {
+   "text": "From",
+   "start": 12.939,
+   "end": 13.096
+  },
+  {
+   "text": "restaurants",
+   "start": 13.174,
+   "end": 13.645
+  },
+  {
+   "text": "and",
+   "start": 13.723,
+   "end": 13.802
+  },
+  {
+   "text": "retail",
+   "start": 13.919,
+   "end": 14.194
+  },
+  {
+   "text": "stores",
+   "start": 14.272,
+   "end": 14.586
+  },
+  {
+   "text": "to",
+   "start": 14.664,
+   "end": 14.743
+  },
+  {
+   "text": "professional",
+   "start": 14.978,
+   "end": 15.213
+  },
+  {
+   "text": "services,",
+   "start": 15.292,
+   "end": 16.194
+  },
+  {
+   "text": "over",
+   "start": 16.233,
+   "end": 16.546
+  },
+  {
+   "text": "150",
+   "start": 16.625,
+   "end": 16.782
+  },
+  {
+   "text": "businesses",
+   "start": 16.821,
+   "end": 18.036
+  },
+  {
+   "text": "are",
+   "start": 18.154,
+   "end": 18.272
+  },
+  {
+   "text": "already",
+   "start": 18.35,
+   "end": 18.742
+  },
+  {
+   "text": "benefiting",
+   "start": 18.86,
+   "end": 19.213
+  },
+  {
+   "text": "from",
+   "start": 19.291,
+   "end": 19.369
+  },
+  {
+   "text": "Barakah.",
+   "start": 19.409,
+   "end": 20.232
+  },
+  {
+   "text": "Simply",
+   "start": 20.311,
+   "end": 20.624
+  },
+  {
+   "text": "offer",
+   "start": 20.703,
+   "end": 20.938
+  },
+  {
+   "text": "an",
+   "start": 20.977,
+   "end": 21.016
+  },
+  {
+   "text": "exclusive",
+   "start": 21.291,
+   "end": 21.565
+  },
+  {
+   "text": "discount,",
+   "start": 21.84,
+   "end": 22.166
+  },
+  {
+   "text": "and",
+   "start": 22.219,
+   "end": 22.271
+  },
+  {
+   "text": "our",
+   "start": 22.349,
+   "end": 22.428
+  },
+  {
+   "text": "members",
+   "start": 22.585,
+   "end": 22.742
+  },
+  {
+   "text": "can",
+   "start": 22.82,
+   "end": 22.898
+  },
+  {
+   "text": "discover",
+   "start": 23.134,
+   "end": 23.369
+  },
+  {
+   "text": "your",
+   "start": 23.447,
+   "end": 23.526
+  },
+  {
+   "text": "business,",
+   "start": 23.839,
+   "end": 24.192
+  },
+  {
+   "text": "visit",
+   "start": 24.231,
+   "end": 24.467
+  },
+  {
+   "text": "your",
+   "start": 24.506,
+   "end": 24.545
+  },
+  {
+   "text": "location",
+   "start": 24.624,
+   "end": 25.251
+  },
+  {
+   "text": "and",
+   "start": 25.329,
+   "end": 25.408
+  },
+  {
+   "text": "redeem",
+   "start": 25.525,
+   "end": 25.8
+  },
+  {
+   "text": "your",
+   "start": 25.878,
+   "end": 25.957
+  },
+  {
+   "text": "offers.",
+   "start": 26.035,
+   "end": 26.78
+  },
+  {
+   "text": "It's",
+   "start": 26.819,
+   "end": 27.055
+  },
+  {
+   "text": "FREE",
+   "start": 27.133,
+   "end": 27.368
+  },
+  {
+   "text": "for",
+   "start": 27.447,
+   "end": 27.525
+  },
+  {
+   "text": "businesses",
+   "start": 27.682,
+   "end": 27.996
+  },
+  {
+   "text": "to",
+   "start": 28.074,
+   "end": 28.152
+  },
+  {
+   "text": "join",
+   "start": 28.27,
+   "end": 28.388
+  },
+  {
+   "text": "Barakah,",
+   "start": 28.407,
+   "end": 29.015
+  },
+  {
+   "text": "and",
+   "start": 29.054,
+   "end": 29.093
+  },
+  {
+   "text": "it",
+   "start": 29.172,
+   "end": 29.25
+  },
+  {
+   "text": "only",
+   "start": 29.329,
+   "end": 29.564
+  },
+  {
+   "text": "takes",
+   "start": 29.76,
+   "end": 29.956
+  },
+  {
+   "text": "one",
+   "start": 30.034,
+   "end": 30.191
+  },
+  {
+   "text": "minute!",
+   "start": 30.544,
+   "end": 30.975
+  },
+  {
+   "text": "Visit",
+   "start": 31.054,
+   "end": 31.132
+  },
+  {
+   "text": "our",
+   "start": 31.211,
+   "end": 31.289
+  },
+  {
+   "text": "website",
+   "start": 31.524,
+   "end": 31.76
+  },
+  {
+   "text": "and",
+   "start": 31.838,
+   "end": 31.917
+  },
+  {
+   "text": "click",
+   "start": 31.995,
+   "end": 32.152
+  },
+  {
+   "text": "on",
+   "start": 32.23,
+   "end": 32.465
+  },
+  {
+   "text": "Sign",
+   "start": 32.544,
+   "end": 32.701
+  },
+  {
+   "text": "Up",
+   "start": 32.779,
+   "end": 32.936
+  },
+  {
+   "text": "as",
+   "start": 33.014,
+   "end": 33.093
+  },
+  {
+   "text": "a",
+   "start": 33.132,
+   "end": 33.171
+  },
+  {
+   "text": "Business.",
+   "start": 33.603,
+   "end": 34.073
+  },
+  {
+   "text": "Once",
+   "start": 34.112,
+   "end": 34.269
+  },
+  {
+   "text": "approved,",
+   "start": 34.622,
+   "end": 35.001
+  },
+  {
+   "text": "you",
+   "start": 35.027,
+   "end": 35.053
+  },
+  {
+   "text": "can",
+   "start": 35.132,
+   "end": 35.289
+  },
+  {
+   "text": "easily",
+   "start": 35.367,
+   "end": 35.759
+  },
+  {
+   "text": "manage",
+   "start": 35.916,
+   "end": 36.073
+  },
+  {
+   "text": "your",
+   "start": 36.112,
+   "end": 36.151
+  },
+  {
+   "text": "business",
+   "start": 36.23,
+   "end": 36.465
+  },
+  {
+   "text": "profile,",
+   "start": 36.543,
+   "end": 37.288
+  },
+  {
+   "text": "update",
+   "start": 37.327,
+   "end": 37.563
+  },
+  {
+   "text": "your",
+   "start": 37.641,
+   "end": 37.72
+  },
+  {
+   "text": "offers,",
+   "start": 37.798,
+   "end": 38.504
+  },
+  {
+   "text": "add",
+   "start": 38.582,
+   "end": 38.661
+  },
+  {
+   "text": "multiple",
+   "start": 38.857,
+   "end": 39.053
+  },
+  {
+   "text": "discounts",
+   "start": 39.327,
+   "end": 39.837
+  },
+  {
+   "text": "and",
+   "start": 39.915,
+   "end": 40.072
+  },
+  {
+   "text": "upload",
+   "start": 40.268,
+   "end": 40.464
+  },
+  {
+   "text": "photos",
+   "start": 40.66,
+   "end": 40.856
+  },
+  {
+   "text": "to",
+   "start": 40.935,
+   "end": 41.013
+  },
+  {
+   "text": "showcase",
+   "start": 41.131,
+   "end": 41.405
+  },
+  {
+   "text": "your",
+   "start": 41.484,
+   "end": 41.562
+  },
+  {
+   "text": "business",
+   "start": 41.758,
+   "end": 41.954
+  },
+  {
+   "text": "to",
+   "start": 41.993,
+   "end": 42.033
+  },
+  {
+   "text": "our",
+   "start": 42.111,
+   "end": 42.189
+  },
+  {
+   "text": "Barakah",
+   "start": 42.229,
+   "end": 42.582
+  },
+  {
+   "text": "members.",
+   "start": 43.013,
+   "end": 43.496
+  },
+  {
+   "text": "And",
+   "start": 43.549,
+   "end": 43.601
+  },
+  {
+   "text": "the",
+   "start": 43.679,
+   "end": 43.758
+  },
+  {
+   "text": "best",
+   "start": 43.875,
+   "end": 43.993
+  },
+  {
+   "text": "part?",
+   "start": 44.071,
+   "end": 44.647
+  },
+  {
+   "text": "You're",
+   "start": 44.672,
+   "end": 44.856
+  },
+  {
+   "text": "making",
+   "start": 45.012,
+   "end": 45.169
+  },
+  {
+   "text": "a",
+   "start": 45.326,
+   "end": 45.666
+  },
+  {
+   "text": "difference!",
+   "start": 46.005,
+   "end": 46.424
+  },
+  {
+   "text": "This",
+   "start": 46.502,
+   "end": 46.581
+  },
+  {
+   "text": "program",
+   "start": 46.777,
+   "end": 46.973
+  },
+  {
+   "text": "was",
+   "start": 47.051,
+   "end": 47.13
+  },
+  {
+   "text": "created",
+   "start": 47.208,
+   "end": 47.6
+  },
+  {
+   "text": "by",
+   "start": 47.679,
+   "end": 47.757
+  },
+  {
+   "text": "the",
+   "start": 47.836,
+   "end": 47.914
+  },
+  {
+   "text": "CYD",
+   "start": 47.992,
+   "end": 48.463
+  },
+  {
+   "text": "Center",
+   "start": 48.541,
+   "end": 48.855
+  },
+  {
+   "text": "to",
+   "start": 49.012,
+   "end": 49.09
+  },
+  {
+   "text": "help",
+   "start": 49.208,
+   "end": 49.326
+  },
+  {
+   "text": "support",
+   "start": 49.522,
+   "end": 49.718
+  },
+  {
+   "text": "youth",
+   "start": 49.757,
+   "end": 49.953
+  },
+  {
+   "text": "programs",
+   "start": 50.031,
+   "end": 50.502
+  },
+  {
+   "text": "and",
+   "start": 50.58,
+   "end": 50.659
+  },
+  {
+   "text": "community",
+   "start": 50.894,
+   "end": 51.129
+  },
+  {
+   "text": "initiatives.",
+   "start": 51.247,
+   "end": 52.149
+  },
+  {
+   "text": "So,",
+   "start": 52.384,
+   "end": 52.671
+  },
+  {
+   "text": "while",
+   "start": 52.724,
+   "end": 52.776
+  },
+  {
+   "text": "you're",
+   "start": 52.815,
+   "end": 52.933
+  },
+  {
+   "text": "growing",
+   "start": 52.972,
+   "end": 53.246
+  },
+  {
+   "text": "your",
+   "start": 53.286,
+   "end": 53.325
+  },
+  {
+   "text": "business,",
+   "start": 53.403,
+   "end": 54.07
+  },
+  {
+   "text": "you're",
+   "start": 54.109,
+   "end": 54.266
+  },
+  {
+   "text": "also",
+   "start": 54.344,
+   "end": 54.58
+  },
+  {
+   "text": "investing",
+   "start": 54.658,
+   "end": 55.207
+  },
+  {
+   "text": "in",
+   "start": 55.246,
+   "end": 55.285
+  },
+  {
+   "text": "your",
+   "start": 55.403,
+   "end": 55.521
+  },
+  {
+   "text": "local",
+   "start": 55.677,
+   "end": 55.834
+  },
+  {
+   "text": "community.",
+   "start": 56.305,
+   "end": 56.815
+  },
+  {
+   "text": "Join",
+   "start": 56.854,
+   "end": 57.089
+  },
+  {
+   "text": "Barakah.",
+   "start": 57.128,
+   "end": 57.952
+  },
+  {
+   "text": "Grow",
+   "start": 58.03,
+   "end": 58.187
+  },
+  {
+   "text": "your",
+   "start": 58.265,
+   "end": 58.422
+  },
+  {
+   "text": "business.",
+   "start": 58.814,
+   "end": 59.233
+  },
+  {
+   "text": "Strengthen",
+   "start": 59.258,
+   "end": 59.598
+  },
+  {
+   "text": "our",
+   "start": 59.755,
+   "end": 59.834
+  },
+  {
+   "text": "community.",
+   "start": 59.912,
+   "end": 60.814
+  },
+  {
+   "text": "Together.",
+   "start": 60.853,
+   "end": 61.559
+  }
+ ]
+}

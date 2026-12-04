@@ -1,0 +1,547 @@
+{
+ "voice": "voice.mp3",
+ "duration": 44.251,
+ "model": "large-v3-turbo",
+ "words": [
+  {
+   "text": "Empty",
+   "start": 0.0,
+   "end": 0.3
+  },
+  {
+   "text": "tables.",
+   "start": 0.3,
+   "end": 0.82
+  },
+  {
+   "text": "Quiet",
+   "start": 1.24,
+   "end": 1.7
+  },
+  {
+   "text": "service",
+   "start": 1.7,
+   "end": 2.14
+  },
+  {
+   "text": "bays.",
+   "start": 2.14,
+   "end": 2.5
+  },
+  {
+   "text": "For",
+   "start": 2.76,
+   "end": 3.3
+  },
+  {
+   "text": "local",
+   "start": 3.3,
+   "end": 3.58
+  },
+  {
+   "text": "businesses,",
+   "start": 3.58,
+   "end": 4.08
+  },
+  {
+   "text": "finding",
+   "start": 4.6,
+   "end": 4.82
+  },
+  {
+   "text": "new",
+   "start": 4.82,
+   "end": 5.06
+  },
+  {
+   "text": "customers",
+   "start": 5.06,
+   "end": 5.5
+  },
+  {
+   "text": "is",
+   "start": 5.5,
+   "end": 5.8
+  },
+  {
+   "text": "harder",
+   "start": 5.8,
+   "end": 6.12
+  },
+  {
+   "text": "than",
+   "start": 6.12,
+   "end": 6.32
+  },
+  {
+   "text": "ever.",
+   "start": 6.32,
+   "end": 6.56
+  },
+  {
+   "text": "That's",
+   "start": 6.9,
+   "end": 7.52
+  },
+  {
+   "text": "why",
+   "start": 7.52,
+   "end": 7.68
+  },
+  {
+   "text": "we",
+   "start": 7.68,
+   "end": 7.86
+  },
+  {
+   "text": "built",
+   "start": 7.86,
+   "end": 8.16
+  },
+  {
+   "text": "LocalPerks,",
+   "start": 8.16,
+   "end": 8.9
+  },
+  {
+   "text": "the",
+   "start": 9.06,
+   "end": 9.42
+  },
+  {
+   "text": "rewards",
+   "start": 9.42,
+   "end": 9.82
+  },
+  {
+   "text": "program",
+   "start": 9.82,
+   "end": 10.2
+  },
+  {
+   "text": "that",
+   "start": 10.2,
+   "end": 10.5
+  },
+  {
+   "text": "puts",
+   "start": 10.5,
+   "end": 10.76
+  },
+  {
+   "text": "your",
+   "start": 10.76,
+   "end": 11.02
+  },
+  {
+   "text": "business",
+   "start": 11.02,
+   "end": 11.42
+  },
+  {
+   "text": "in",
+   "start": 11.42,
+   "end": 11.7
+  },
+  {
+   "text": "front",
+   "start": 11.7,
+   "end": 11.9
+  },
+  {
+   "text": "of",
+   "start": 11.9,
+   "end": 12.04
+  },
+  {
+   "text": "thousands",
+   "start": 12.04,
+   "end": 12.48
+  },
+  {
+   "text": "of",
+   "start": 12.48,
+   "end": 12.72
+  },
+  {
+   "text": "local",
+   "start": 12.72,
+   "end": 12.98
+  },
+  {
+   "text": "shoppers,",
+   "start": 12.98,
+   "end": 13.48
+  },
+  {
+   "text": "and",
+   "start": 13.48,
+   "end": 13.9
+  },
+  {
+   "text": "keeps",
+   "start": 13.9,
+   "end": 14.2
+  },
+  {
+   "text": "them",
+   "start": 14.2,
+   "end": 14.36
+  },
+  {
+   "text": "coming",
+   "start": 14.36,
+   "end": 14.64
+  },
+  {
+   "text": "back.",
+   "start": 14.64,
+   "end": 14.96
+  },
+  {
+   "text": "Here's",
+   "start": 15.26,
+   "end": 15.74
+  },
+  {
+   "text": "how",
+   "start": 15.74,
+   "end": 15.86
+  },
+  {
+   "text": "it",
+   "start": 15.86,
+   "end": 15.98
+  },
+  {
+   "text": "works.",
+   "start": 15.98,
+   "end": 16.32
+  },
+  {
+   "text": "Customers",
+   "start": 16.64,
+   "end": 17.28
+  },
+  {
+   "text": "browse",
+   "start": 17.28,
+   "end": 17.62
+  },
+  {
+   "text": "our",
+   "start": 17.62,
+   "end": 17.82
+  },
+  {
+   "text": "business",
+   "start": 17.82,
+   "end": 18.16
+  },
+  {
+   "text": "directory",
+   "start": 18.16,
+   "end": 18.64
+  },
+  {
+   "text": "to",
+   "start": 18.64,
+   "end": 18.96
+  },
+  {
+   "text": "discover",
+   "start": 18.96,
+   "end": 19.32
+  },
+  {
+   "text": "places",
+   "start": 19.32,
+   "end": 19.7
+  },
+  {
+   "text": "near",
+   "start": 19.7,
+   "end": 19.96
+  },
+  {
+   "text": "them.",
+   "start": 19.96,
+   "end": 20.16
+  },
+  {
+   "text": "Your",
+   "start": 20.48,
+   "end": 20.84
+  },
+  {
+   "text": "profile",
+   "start": 20.84,
+   "end": 21.26
+  },
+  {
+   "text": "shows",
+   "start": 21.26,
+   "end": 21.68
+  },
+  {
+   "text": "off",
+   "start": 21.68,
+   "end": 21.9
+  },
+  {
+   "text": "who",
+   "start": 21.9,
+   "end": 22.1
+  },
+  {
+   "text": "you",
+   "start": 22.1,
+   "end": 22.26
+  },
+  {
+   "text": "are,",
+   "start": 22.26,
+   "end": 22.6
+  },
+  {
+   "text": "with",
+   "start": 22.6,
+   "end": 22.96
+  },
+  {
+   "text": "photos,",
+   "start": 22.96,
+   "end": 23.44
+  },
+  {
+   "text": "hours",
+   "start": 23.7,
+   "end": 24.08
+  },
+  {
+   "text": "and",
+   "start": 24.12,
+   "end": 24.42
+  },
+  {
+   "text": "reviews.",
+   "start": 24.42,
+   "end": 24.8
+  },
+  {
+   "text": "Post",
+   "start": 25.2,
+   "end": 25.66
+  },
+  {
+   "text": "exclusive",
+   "start": 25.66,
+   "end": 26.24
+  },
+  {
+   "text": "discounts",
+   "start": 26.24,
+   "end": 26.78
+  },
+  {
+   "text": "and",
+   "start": 26.78,
+   "end": 26.96
+  },
+  {
+   "text": "offers,",
+   "start": 26.96,
+   "end": 27.32
+  },
+  {
+   "text": "and",
+   "start": 27.32,
+   "end": 27.86
+  },
+  {
+   "text": "watch",
+   "start": 27.86,
+   "end": 28.16
+  },
+  {
+   "text": "members",
+   "start": 28.16,
+   "end": 28.54
+  },
+  {
+   "text": "redeem",
+   "start": 28.54,
+   "end": 28.92
+  },
+  {
+   "text": "them",
+   "start": 28.92,
+   "end": 29.14
+  },
+  {
+   "text": "in",
+   "start": 29.14,
+   "end": 29.3
+  },
+  {
+   "text": "store.",
+   "start": 29.3,
+   "end": 29.64
+  },
+  {
+   "text": "And",
+   "start": 30.0,
+   "end": 30.3
+  },
+  {
+   "text": "signing",
+   "start": 30.3,
+   "end": 30.66
+  },
+  {
+   "text": "up",
+   "start": 30.66,
+   "end": 30.9
+  },
+  {
+   "text": "takes",
+   "start": 30.9,
+   "end": 31.22
+  },
+  {
+   "text": "just",
+   "start": 31.22,
+   "end": 31.5
+  },
+  {
+   "text": "a",
+   "start": 31.5,
+   "end": 31.62
+  },
+  {
+   "text": "few",
+   "start": 31.62,
+   "end": 31.76
+  },
+  {
+   "text": "minutes.",
+   "start": 31.76,
+   "end": 32.1
+  },
+  {
+   "text": "The",
+   "start": 32.36,
+   "end": 32.72
+  },
+  {
+   "text": "result?",
+   "start": 32.72,
+   "end": 33.1
+  },
+  {
+   "text": "Fuller",
+   "start": 33.34,
+   "end": 33.96
+  },
+  {
+   "text": "tables.",
+   "start": 33.96,
+   "end": 34.38
+  },
+  {
+   "text": "Busier",
+   "start": 34.62,
+   "end": 35.26
+  },
+  {
+   "text": "bays.",
+   "start": 35.26,
+   "end": 35.78
+  },
+  {
+   "text": "Customers",
+   "start": 36.22,
+   "end": 36.68
+  },
+  {
+   "text": "who",
+   "start": 36.68,
+   "end": 36.96
+  },
+  {
+   "text": "return",
+   "start": 36.96,
+   "end": 37.38
+  },
+  {
+   "text": "again",
+   "start": 37.38,
+   "end": 37.88
+  },
+  {
+   "text": "and",
+   "start": 37.88,
+   "end": 38.22
+  },
+  {
+   "text": "again.",
+   "start": 38.22,
+   "end": 38.58
+  },
+  {
+   "text": "Join",
+   "start": 38.84,
+   "end": 39.4
+  },
+  {
+   "text": "LocalPerks",
+   "start": 39.4,
+   "end": 39.98
+  },
+  {
+   "text": "today,",
+   "start": 39.98,
+   "end": 40.3
+  },
+  {
+   "text": "at",
+   "start": 40.3,
+   "end": 40.84
+  },
+  {
+   "text": "localperks",
+   "start": 40.84,
+   "end": 41.581
+  },
+  {
+   "text": "dot",
+   "start": 41.581,
+   "end": 41.804
+  },
+  {
+   "text": "com.",
+   "start": 41.804,
+   "end": 42.1
+  },
+  {
+   "text": "Grow",
+   "start": 42.3,
+   "end": 42.76
+  },
+  {
+   "text": "with",
+   "start": 42.76,
+   "end": 43.0
+  },
+  {
+   "text": "your",
+   "start": 43.0,
+   "end": 43.14
+  },
+  {
+   "text": "community.",
+   "start": 43.14,
+   "end": 43.62
+  }
+ ]
+}
