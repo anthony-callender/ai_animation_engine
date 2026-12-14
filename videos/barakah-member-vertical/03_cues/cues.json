@@ -1,0 +1,627 @@
+{
+ "meta": {
+  "duration": 37.79,
+  "voice": "../01_voice/voice.mp3",
+  "slug": "barakah-member-vertical",
+  "music": null,
+  "music_gain": 0.25
+ },
+ "cueList": [
+  {
+   "id": "hook",
+   "start": 0.0,
+   "end": 5.792,
+   "phraseEnd": 0.0,
+   "phrase": null,
+   "text": "",
+   "note": "Busy animated street: Pizza Deluxe + Fresh Market, families shopping and dining.",
+   "score": 1.0,
+   "sfx": []
+  },
+  {
+   "id": "unlock",
+   "start": 5.792,
+   "end": 14.771,
+   "phraseEnd": 7.232,
+   "phrase": "With Barakah, unlock",
+   "text": "With Barakah, unlock",
+   "note": "Five real partner cards (restaurant, grocery, auto, dentist, gym), 150+ businesses, From $7.50/month.",
+   "score": 1.0,
+   "sfx": []
+  },
+  {
+   "id": "discover",
+   "start": 14.771,
+   "end": 22.14,
+   "phraseEnd": 15.891,
+   "phrase": "Discover local businesses",
+   "text": "Discover local businesses",
+   "note": "Phone: the real joinbarakah.com/offers page on mobile → Filters → categories → Food / Healthcare / Sports.",
+   "score": 1.0,
+   "sfx": []
+  },
+  {
+   "id": "present",
+   "start": 22.14,
+   "end": 27.492,
+   "phraseEnd": 23.42,
+   "phrase": "Barakah members simply",
+   "text": "Barakah members simply",
+   "note": "Checkout: member shows her Barakah tag, 10% applied, receipt $93.80 → you saved $9.38.",
+   "score": 1.0,
+   "sfx": []
+  },
+  {
+   "id": "charity",
+   "start": 27.492,
+   "end": 33.515,
+   "phraseEnd": 28.652,
+   "phrase": "And the best part?",
+   "text": "And the best part?",
+   "note": "Community art + Your membership → Barakah → Local youth projects; Sadaqah Jariyah.",
+   "score": 1.0,
+   "sfx": []
+  },
+  {
+   "id": "outro",
+   "start": 33.515,
+   "end": 37.79,
+   "phraseEnd": 34.955,
+   "phrase": "Save more. Give",
+   "text": "Save more. Give",
+   "note": "Logo, Save more · Give back · Join Barakah today!, Join Today button, JoinBarakah.com, scrolling partner logos.",
+   "score": 1.0,
+   "sfx": []
+  }
+ ],
+ "cues": {
+  "hook": {
+   "id": "hook",
+   "start": 0.0,
+   "end": 5.792,
+   "phraseEnd": 0.0,
+   "phrase": null,
+   "text": "",
+   "note": "Busy animated street: Pizza Deluxe + Fresh Market, families shopping and dining.",
+   "score": 1.0,
+   "sfx": []
+  },
+  "unlock": {
+   "id": "unlock",
+   "start": 5.792,
+   "end": 14.771,
+   "phraseEnd": 7.232,
+   "phrase": "With Barakah, unlock",
+   "text": "With Barakah, unlock",
+   "note": "Five real partner cards (restaurant, grocery, auto, dentist, gym), 150+ businesses, From $7.50/month.",
+   "score": 1.0,
+   "sfx": []
+  },
+  "discover": {
+   "id": "discover",
+   "start": 14.771,
+   "end": 22.14,
+   "phraseEnd": 15.891,
+   "phrase": "Discover local businesses",
+   "text": "Discover local businesses",
+   "note": "Phone: the real joinbarakah.com/offers page on mobile → Filters → categories → Food / Healthcare / Sports.",
+   "score": 1.0,
+   "sfx": []
+  },
+  "present": {
+   "id": "present",
+   "start": 22.14,
+   "end": 27.492,
+   "phraseEnd": 23.42,
+   "phrase": "Barakah members simply",
+   "text": "Barakah members simply",
+   "note": "Checkout: member shows her Barakah tag, 10% applied, receipt $93.80 → you saved $9.38.",
+   "score": 1.0,
+   "sfx": []
+  },
+  "charity": {
+   "id": "charity",
+   "start": 27.492,
+   "end": 33.515,
+   "phraseEnd": 28.652,
+   "phrase": "And the best part?",
+   "text": "And the best part?",
+   "note": "Community art + Your membership → Barakah → Local youth projects; Sadaqah Jariyah.",
+   "score": 1.0,
+   "sfx": []
+  },
+  "outro": {
+   "id": "outro",
+   "start": 33.515,
+   "end": 37.79,
+   "phraseEnd": 34.955,
+   "phrase": "Save more. Give",
+   "text": "Save more. Give",
+   "note": "Logo, Save more · Give back · Join Barakah today!, Join Today button, JoinBarakah.com, scrolling partner logos.",
+   "score": 1.0,
+   "sfx": []
+  }
+ },
+ "words": [
+  {
+   "text": "What",
+   "start": 0.0,
+   "end": 0.14
+  },
+  {
+   "text": "if",
+   "start": 0.16,
+   "end": 0.32
+  },
+  {
+   "text": "every",
+   "start": 0.4,
+   "end": 0.72
+  },
+  {
+   "text": "purchase",
+   "start": 0.8,
+   "end": 1.2
+  },
+  {
+   "text": "could",
+   "start": 1.28,
+   "end": 1.36
+  },
+  {
+   "text": "help",
+   "start": 1.44,
+   "end": 1.52
+  },
+  {
+   "text": "you",
+   "start": 1.6,
+   "end": 1.76
+  },
+  {
+   "text": "save",
+   "start": 1.88,
+   "end": 2.0
+  },
+  {
+   "text": "money,",
+   "start": 2.08,
+   "end": 2.64
+  },
+  {
+   "text": "earn",
+   "start": 2.76,
+   "end": 2.88
+  },
+  {
+   "text": "good",
+   "start": 3.0,
+   "end": 3.12
+  },
+  {
+   "text": "deeds,",
+   "start": 3.16,
+   "end": 3.68
+  },
+  {
+   "text": "and",
+   "start": 3.72,
+   "end": 3.76
+  },
+  {
+   "text": "make",
+   "start": 3.84,
+   "end": 3.92
+  },
+  {
+   "text": "a",
+   "start": 4.0,
+   "end": 4.16
+  },
+  {
+   "text": "difference",
+   "start": 4.36,
+   "end": 4.56
+  },
+  {
+   "text": "in",
+   "start": 4.6,
+   "end": 4.64
+  },
+  {
+   "text": "your",
+   "start": 4.72,
+   "end": 4.8
+  },
+  {
+   "text": "community?",
+   "start": 4.88,
+   "end": 5.739
+  },
+  {
+   "text": "With",
+   "start": 5.792,
+   "end": 5.952
+  },
+  {
+   "text": "Barakah,",
+   "start": 6.032,
+   "end": 6.832
+  },
+  {
+   "text": "unlock",
+   "start": 6.912,
+   "end": 7.232
+  },
+  {
+   "text": "exclusive",
+   "start": 7.392,
+   "end": 7.952
+  },
+  {
+   "text": "discounts",
+   "start": 8.192,
+   "end": 8.512
+  },
+  {
+   "text": "at",
+   "start": 8.592,
+   "end": 8.672
+  },
+  {
+   "text": "over",
+   "start": 8.752,
+   "end": 8.992
+  },
+  {
+   "text": "150",
+   "start": 9.112,
+   "end": 9.952
+  },
+  {
+   "text": "Muslim",
+   "start": 10.032,
+   "end": 10.432
+  },
+  {
+   "text": "and",
+   "start": 10.512,
+   "end": 10.592
+  },
+  {
+   "text": "local",
+   "start": 10.672,
+   "end": 10.912
+  },
+  {
+   "text": "businesses",
+   "start": 10.992,
+   "end": 11.632
+  },
+  {
+   "text": "all",
+   "start": 11.712,
+   "end": 11.872
+  },
+  {
+   "text": "over",
+   "start": 11.992,
+   "end": 12.112
+  },
+  {
+   "text": "town,",
+   "start": 12.192,
+   "end": 12.792
+  },
+  {
+   "text": "for",
+   "start": 12.832,
+   "end": 12.912
+  },
+  {
+   "text": "just",
+   "start": 12.992,
+   "end": 13.072
+  },
+  {
+   "text": "a",
+   "start": 13.232,
+   "end": 13.272
+  },
+  {
+   "text": "few",
+   "start": 13.312,
+   "end": 13.472
+  },
+  {
+   "text": "dollars",
+   "start": 13.552,
+   "end": 13.792
+  },
+  {
+   "text": "a",
+   "start": 13.872,
+   "end": 13.952
+  },
+  {
+   "text": "month!",
+   "start": 14.392,
+   "end": 14.531
+  },
+  {
+   "text": "Discover",
+   "start": 14.771,
+   "end": 15.011
+  },
+  {
+   "text": "local",
+   "start": 15.091,
+   "end": 15.331
+  },
+  {
+   "text": "businesses",
+   "start": 15.411,
+   "end": 15.891
+  },
+  {
+   "text": "from",
+   "start": 15.971,
+   "end": 16.051
+  },
+  {
+   "text": "your",
+   "start": 16.131,
+   "end": 16.211
+  },
+  {
+   "text": "phone,",
+   "start": 16.491,
+   "end": 16.824
+  },
+  {
+   "text": "and",
+   "start": 16.878,
+   "end": 16.931
+  },
+  {
+   "text": "find",
+   "start": 17.051,
+   "end": 17.171
+  },
+  {
+   "text": "exclusive",
+   "start": 17.451,
+   "end": 17.731
+  },
+  {
+   "text": "offers",
+   "start": 17.811,
+   "end": 18.211
+  },
+  {
+   "text": "across",
+   "start": 18.291,
+   "end": 18.531
+  },
+  {
+   "text": "a",
+   "start": 18.571,
+   "end": 18.611
+  },
+  {
+   "text": "variety",
+   "start": 18.691,
+   "end": 19.091
+  },
+  {
+   "text": "of",
+   "start": 19.171,
+   "end": 19.251
+  },
+  {
+   "text": "categories,",
+   "start": 19.331,
+   "end": 20.171
+  },
+  {
+   "text": "saving",
+   "start": 20.211,
+   "end": 20.531
+  },
+  {
+   "text": "you",
+   "start": 20.611,
+   "end": 20.691
+  },
+  {
+   "text": "money",
+   "start": 20.891,
+   "end": 21.091
+  },
+  {
+   "text": "every",
+   "start": 21.171,
+   "end": 21.411
+  },
+  {
+   "text": "day.",
+   "start": 21.491,
+   "end": 22.1
+  },
+  {
+   "text": "Barakah",
+   "start": 22.14,
+   "end": 22.54
+  },
+  {
+   "text": "members",
+   "start": 22.62,
+   "end": 23.02
+  },
+  {
+   "text": "simply",
+   "start": 23.1,
+   "end": 23.42
+  },
+  {
+   "text": "present",
+   "start": 23.5,
+   "end": 23.82
+  },
+  {
+   "text": "their",
+   "start": 23.9,
+   "end": 23.98
+  },
+  {
+   "text": "Barakah",
+   "start": 24.06,
+   "end": 24.46
+  },
+  {
+   "text": "tag",
+   "start": 24.62,
+   "end": 24.78
+  },
+  {
+   "text": "at",
+   "start": 24.86,
+   "end": 24.94
+  },
+  {
+   "text": "businesses",
+   "start": 25.02,
+   "end": 25.5
+  },
+  {
+   "text": "during",
+   "start": 25.58,
+   "end": 25.82
+  },
+  {
+   "text": "checkout,",
+   "start": 26.14,
+   "end": 26.513
+  },
+  {
+   "text": "and",
+   "start": 26.567,
+   "end": 26.62
+  },
+  {
+   "text": "save.",
+   "start": 26.7,
+   "end": 27.452
+  },
+  {
+   "text": "And",
+   "start": 27.492,
+   "end": 27.572
+  },
+  {
+   "text": "the",
+   "start": 27.612,
+   "end": 27.652
+  },
+  {
+   "text": "best",
+   "start": 27.732,
+   "end": 27.972
+  },
+  {
+   "text": "part?",
+   "start": 28.292,
+   "end": 28.652
+  },
+  {
+   "text": "Your",
+   "start": 28.692,
+   "end": 28.852
+  },
+  {
+   "text": "Barakah",
+   "start": 28.932,
+   "end": 29.332
+  },
+  {
+   "text": "membership",
+   "start": 29.612,
+   "end": 29.892
+  },
+  {
+   "text": "helps",
+   "start": 29.972,
+   "end": 30.172
+  },
+  {
+   "text": "support",
+   "start": 30.212,
+   "end": 30.612
+  },
+  {
+   "text": "local",
+   "start": 30.692,
+   "end": 31.012
+  },
+  {
+   "text": "youth",
+   "start": 31.092,
+   "end": 31.252
+  },
+  {
+   "text": "projects",
+   "start": 31.332,
+   "end": 31.812
+  },
+  {
+   "text": "through",
+   "start": 31.892,
+   "end": 32.052
+  },
+  {
+   "text": "ongoing",
+   "start": 32.132,
+   "end": 32.612
+  },
+  {
+   "text": "charity.",
+   "start": 32.732,
+   "end": 33.435
+  },
+  {
+   "text": "Save",
+   "start": 33.515,
+   "end": 33.835
+  },
+  {
+   "text": "more.",
+   "start": 33.995,
+   "end": 34.715
+  },
+  {
+   "text": "Give",
+   "start": 34.835,
+   "end": 34.955
+  },
+  {
+   "text": "back.",
+   "start": 35.035,
+   "end": 35.755
+  },
+  {
+   "text": "Join",
+   "start": 35.915,
+   "end": 36.075
+  },
+  {
+   "text": "Barakah",
+   "start": 36.115,
+   "end": 36.475
+  },
+  {
+   "text": "today!",
+   "start": 36.555,
+   "end": 37.195
+  }
+ ]
+}

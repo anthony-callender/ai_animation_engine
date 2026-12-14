@@ -1,0 +1,168 @@
+{
+ "meta": {
+  "duration": 29,
+  "voice": "../01_voice/voice.wav",
+  "slug": "erika-sanchez-reel",
+  "music": null,
+  "music_gain": 0.25
+ },
+ "cueList": [
+  {
+   "id": "hook",
+   "start": 0.0,
+   "end": 4.5,
+   "phraseEnd": 0.0,
+   "phrase": null,
+   "text": "",
+   "note": "Two soft circles: \"tú\" (terracotta) and a small child circle. A speech bubble from \"tú\"; behind it a faded bubble echoes from a ghost circle \"mamá\".\nCaption: \"A veces le hablas a tu hijo…\" then \"y escuchas la voz de tu mamá.\"",
+   "score": 1.0,
+   "sfx": []
+  },
+  {
+   "id": "learned",
+   "start": 4.5,
+   "end": 8.5,
+   "phraseEnd": 4.5,
+   "phrase": null,
+   "text": "",
+   "note": "The ghost circle becomes solid; a thread draws from \"mamá\" to \"tú\". Caption: \"No es un error. Es algo que aprendiste en casa.\"",
+   "score": 1.0,
+   "sfx": []
+  },
+  {
+   "id": "generations",
+   "start": 8.5,
+   "end": 13.0,
+   "phraseEnd": 8.5,
+   "phrase": null,
+   "text": "",
+   "note": "Camera pulls back: abuela, mamá, tú, hijo in a gentle vertical line joined by one thread. Three small words travel down the thread: amar, cuidar, reaccionar.\nSmall label: \"Una mirada desde las constelaciones familiares\".",
+   "score": 1.0,
+   "sfx": []
+  },
+  {
+   "id": "pause",
+   "start": 13.0,
+   "end": 20.0,
+   "phraseEnd": 13.0,
+   "phrase": null,
+   "text": "",
+   "note": "The scene fades; a breathing circle grows and shrinks. Caption: \"La próxima vez, haz una pausa.\" Steps: 1 Respira, 2 Pregúntate.",
+   "score": 1.0,
+   "sfx": []
+  },
+  {
+   "id": "pause.ask",
+   "start": 16.5,
+   "end": 20.0,
+   "phraseEnd": 16.5,
+   "phrase": null,
+   "text": "",
+   "note": "The question card: \"¿Esto es mío… o lo aprendí?\"",
+   "score": 1.0,
+   "sfx": []
+  },
+  {
+   "id": "choose",
+   "start": 20.0,
+   "end": 24.5,
+   "phraseEnd": 20.0,
+   "phrase": null,
+   "text": "",
+   "note": "The thread returns; at \"tú\" it gets a small knot of light. Some words continue to the child (amar, cuidar), \"reaccionar\" stops and fades. Caption: \"Agradece lo que recibiste… y elige qué quieres seguir dando.\"",
+   "score": 1.0,
+   "sfx": []
+  },
+  {
+   "id": "cta",
+   "start": 24.5,
+   "end": 29,
+   "phraseEnd": 24.5,
+   "phrase": null,
+   "text": "",
+   "note": "End card: \"Guarda este video para tu próxima pausa 🤍\", the handle, and \"Contenido educativo · No reemplaza un proceso terapéutico\".",
+   "score": 1.0,
+   "sfx": []
+  }
+ ],
+ "cues": {
+  "hook": {
+   "id": "hook",
+   "start": 0.0,
+   "end": 4.5,
+   "phraseEnd": 0.0,
+   "phrase": null,
+   "text": "",
+   "note": "Two soft circles: \"tú\" (terracotta) and a small child circle. A speech bubble from \"tú\"; behind it a faded bubble echoes from a ghost circle \"mamá\".\nCaption: \"A veces le hablas a tu hijo…\" then \"y escuchas la voz de tu mamá.\"",
+   "score": 1.0,
+   "sfx": []
+  },
+  "learned": {
+   "id": "learned",
+   "start": 4.5,
+   "end": 8.5,
+   "phraseEnd": 4.5,
+   "phrase": null,
+   "text": "",
+   "note": "The ghost circle becomes solid; a thread draws from \"mamá\" to \"tú\". Caption: \"No es un error. Es algo que aprendiste en casa.\"",
+   "score": 1.0,
+   "sfx": []
+  },
+  "generations": {
+   "id": "generations",
+   "start": 8.5,
+   "end": 13.0,
+   "phraseEnd": 8.5,
+   "phrase": null,
+   "text": "",
+   "note": "Camera pulls back: abuela, mamá, tú, hijo in a gentle vertical line joined by one thread. Three small words travel down the thread: amar, cuidar, reaccionar.\nSmall label: \"Una mirada desde las constelaciones familiares\".",
+   "score": 1.0,
+   "sfx": []
+  },
+  "pause": {
+   "id": "pause",
+   "start": 13.0,
+   "end": 20.0,
+   "phraseEnd": 13.0,
+   "phrase": null,
+   "text": "",
+   "note": "The scene fades; a breathing circle grows and shrinks. Caption: \"La próxima vez, haz una pausa.\" Steps: 1 Respira, 2 Pregúntate.",
+   "score": 1.0,
+   "sfx": []
+  },
+  "pause.ask": {
+   "id": "pause.ask",
+   "start": 16.5,
+   "end": 20.0,
+   "phraseEnd": 16.5,
+   "phrase": null,
+   "text": "",
+   "note": "The question card: \"¿Esto es mío… o lo aprendí?\"",
+   "score": 1.0,
+   "sfx": []
+  },
+  "choose": {
+   "id": "choose",
+   "start": 20.0,
+   "end": 24.5,
+   "phraseEnd": 20.0,
+   "phrase": null,
+   "text": "",
+   "note": "The thread returns; at \"tú\" it gets a small knot of light. Some words continue to the child (amar, cuidar), \"reaccionar\" stops and fades. Caption: \"Agradece lo que recibiste… y elige qué quieres seguir dando.\"",
+   "score": 1.0,
+   "sfx": []
+  },
+  "cta": {
+   "id": "cta",
+   "start": 24.5,
+   "end": 29,
+   "phraseEnd": 24.5,
+   "phrase": null,
+   "text": "",
+   "note": "End card: \"Guarda este video para tu próxima pausa 🤍\", the handle, and \"Contenido educativo · No reemplaza un proceso terapéutico\".",
+   "score": 1.0,
+   "sfx": []
+  }
+ },
+ "words": []
+}

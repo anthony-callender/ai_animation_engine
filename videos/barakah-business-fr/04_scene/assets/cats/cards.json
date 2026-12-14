@@ -1,0 +1,420 @@
+{
+ "Food & Restaurants": [
+  {
+   "name": "Al Quds Grill",
+   "src": "/api/media/file/business-logo-al-quds-grill-8321a1721a-1.png?prefix=media",
+   "disc": "10% off",
+   "lines": [
+    "VIP Sponsor",
+    "Al Quds Grill",
+    "10% off",
+    "4.5",
+    "(1665)",
+    "·",
+    "Food & Restaurants",
+    "·",
+    "Montréal"
+   ],
+   "img": "c0_0.png"
+  },
+  {
+   "name": "B12 Burgers - Kirkland",
+   "src": "/api/media/file/business-logo-b12-burgers-st-charles-f0feb77b8a-1.png?prefix=media",
+   "disc": "10% off",
+   "lines": [
+    "VIP Sponsor",
+    "B12 Burgers - Kirkland",
+    "10% off",
+    "4.7",
+    "(2264)",
+    "·",
+    "Food & Restaurants",
+    "·",
+    "Kirkland"
+   ],
+   "img": "c0_1.png"
+  },
+  {
+   "name": "Cabananut",
+   "src": "/api/media/file/business-logo-cabananut-5bd3e3c2dd-1.png?prefix=media",
+   "disc": "10% off",
+   "lines": [
+    "VIP Sponsor",
+    "Cabananut",
+    "10% off",
+    "Business details",
+    "·",
+    "Food & Restaurants",
+    "·",
+    "Montréal",
+    "·"
+   ],
+   "img": "c0_2.png"
+  },
+  {
+   "name": "Centrale Bergham - Côte-Vertu",
+   "src": "/api/media/file/business-logo-centrale-bergham-cote-vertu-631f89ffcb-1.png?prefix=media",
+   "disc": "2 for 1",
+   "lines": [
+    "VIP Sponsor",
+    "Centrale Bergham - Côte-Vertu",
+    "2 for 1",
+    "Business details",
+    "·",
+    "Food & Restaurants",
+    "·",
+    "Montréal",
+    "·"
+   ],
+   "img": "c0_3.png"
+  },
+  {
+   "name": "Centrale Bergham - Curé-Labelle",
+   "src": "/api/media/file/business-logo-centrale-bergham-cote-vertu-631f89ffcb-1.png?prefix=media",
+   "disc": "2 for 1",
+   "lines": [
+    "VIP Sponsor",
+    "Centrale Bergham - Curé-Labelle",
+    "2 for 1",
+    "3.9",
+    "(1105)",
+    "·",
+    "Food & Restaurants",
+    "·",
+    "Laval"
+   ],
+   "img": "c0_4.png"
+  },
+  {
+   "name": "Chateau Kabab - Des Sources",
+   "src": "/api/media/file/business-logo-chateau-kabab-des-sources-0436f9a5e3-1.png?prefix=media",
+   "disc": "10% off",
+   "lines": [
+    "VIP Sponsor",
+    "Chateau Kabab - Des Sources",
+    "10% off",
+    "4.4",
+    "(1832)",
+    "·",
+    "Food & Restaurants",
+    "·",
+    "Dollard-des-Ormeaux"
+   ],
+   "img": "c0_5.png"
+  }
+ ],
+ "Auto & Transportation": [
+  {
+   "name": "A&E Repairs - Garage and Mobile Tire Service",
+   "src": "/api/media/file/business-logo-a-and-e-repairs-garage-and-mobile-tire-service-d0b7e512dc-1.png?prefix=media",
+   "disc": "10% off",
+   "lines": [
+    "VIP Sponsor",
+    "A&E Repairs - Garage and Mobile Tire Service",
+    "10% off",
+    "5.0",
+    "(10)",
+    "·",
+    "Auto & Transportation",
+    "·",
+    "Rigaud"
+   ],
+   "img": "c1_0.png"
+  },
+  {
+   "name": "Auto Cle En Main",
+   "src": "/api/media/file/business-logo-auto-cle-en-main-06f388a83a-1.png?prefix=media",
+   "disc": "3% off",
+   "lines": [
+    "Auto Cle En Main",
+    "3% off",
+    "Business details",
+    "·",
+    "Auto & Transportation",
+    "·",
+    "Montréal",
+    "·",
+    "·"
+   ],
+   "img": "c1_1.png"
+  },
+  {
+   "name": "Livano Agency",
+   "src": "/api/media/file/business-logo-livano-agency-c722eb01ae-1.png?prefix=media",
+   "disc": "10% off",
+   "lines": [
+    "Livano Agency",
+    "10% off",
+    "Business details",
+    "·",
+    "Auto & Transportation",
+    "·",
+    "Montréal",
+    "·",
+    "·"
+   ],
+   "img": "c1_2.png"
+  }
+ ],
+ "Healthcare": [
+  {
+   "name": "Hijama Unicity - Cupping Clinic",
+   "src": "/api/media/file/business-logo-hijama-unicity-cupping-clinic-e5df2726d9-1.png?prefix=media",
+   "disc": "10% off",
+   "lines": [
+    "Hijama Unicity - Cupping Clinic",
+    "10% off",
+    "5.0",
+    "(290)",
+    "·",
+    "Healthcare",
+    "·",
+    "Montréal",
+    "·"
+   ],
+   "img": "c2_0.png"
+  },
+  {
+   "name": "Hygiene Dentaire West Island",
+   "src": "/api/media/file/business-logo-hygiene-dentaire-west-island-de5b47c8cd-1.png?prefix=media",
+   "disc": "5% off",
+   "lines": [
+    "Hygiene Dentaire West Island",
+    "5% off",
+    "Business details",
+    "·",
+    "Healthcare",
+    "·",
+    "Mobile service",
+    "·",
+    "·"
+   ],
+   "img": "c2_1.png"
+  },
+  {
+   "name": "Level Up Coach",
+   "src": "/api/media/file/business-logo-level-up-coach-09ef2da81f-1.png?prefix=media",
+   "disc": "15% off",
+   "lines": [
+    "Level Up Coach",
+    "15% off",
+    "5.0",
+    "(14)",
+    "·",
+    "Healthcare",
+    "·",
+    "Montréal",
+    "·"
+   ],
+   "img": "c2_2.png"
+  },
+  {
+   "name": "Lunetterie Opti-Expert",
+   "src": "/api/media/file/business-logo-lunetterie-opti-expert-25036977f7-1.png?prefix=media",
+   "disc": "10% off",
+   "lines": [
+    "Lunetterie Opti-Expert",
+    "10% off",
+    "4.9",
+    "(44)",
+    "·",
+    "Healthcare",
+    "·",
+    "Montréal",
+    "·"
+   ],
+   "img": "c2_3.png"
+  },
+  {
+   "name": "NutriMedicine Center",
+   "src": "/api/media/file/business-logo-nutrimedicine-center-110ff55c67-1.png?prefix=media",
+   "disc": "10% off",
+   "lines": [
+    "NutriMedicine Center",
+    "10% off",
+    "4.5",
+    "(15)",
+    "·",
+    "Healthcare",
+    "·",
+    "Dollard-des-Ormeaux",
+    "·"
+   ],
+   "img": "c2_4.png"
+  },
+  {
+   "name": "Omnicure Physio",
+   "src": "/api/media/file/business-logo-omnicure-physio-de164a8a39-1.png?prefix=media",
+   "disc": "15% off",
+   "lines": [
+    "Omnicure Physio",
+    "15% off",
+    "5.0",
+    "(180)",
+    "·",
+    "Healthcare",
+    "·",
+    "Montréal",
+    "·"
+   ],
+   "img": "c2_5.png"
+  }
+ ],
+ "Sports & Fitness": [
+  {
+   "name": "Académie Renzo Gracie",
+   "src": "/api/media/file/business-logo-academie-renzo-gracie-f7143975d3-1.png?prefix=media",
+   "disc": "20% off",
+   "lines": [
+    "Académie Renzo Gracie",
+    "20% off",
+    "Business details",
+    "·",
+    "Sports & Fitness",
+    "·",
+    "Montréal",
+    "·",
+    "·"
+   ],
+   "img": "c3_0.png"
+  },
+  {
+   "name": "Coach Samina",
+   "src": "/api/media/file/business-logo-coach-samina-c717c8c3a7-1.png?prefix=media",
+   "disc": "15% off",
+   "lines": [
+    "Coach Samina",
+    "15% off",
+    "Business details",
+    "·",
+    "Sports & Fitness",
+    "·",
+    "Mobile service",
+    "·",
+    "·"
+   ],
+   "img": "c3_1.png"
+  },
+  {
+   "name": "Invincible Fitness and Personal Training",
+   "src": "/api/media/file/business-logo-invincible-fitness-and-personal-training-1158c4f162-1.png",
+   "disc": "10% off",
+   "lines": [
+    "Invincible Fitness and Personal Training",
+    "10% off",
+    "5.0",
+    "(16)",
+    "·",
+    "Sports & Fitness",
+    "·",
+    "Dollard-des-Ormeaux",
+    "·"
+   ],
+   "img": "c3_2.png"
+  }
+ ],
+ "Retail & Shopping": [
+  {
+   "name": "Boutique Empire Linen",
+   "src": "/api/media/file/business-logo-boutique-empire-linen-ca2c6cbf6f-1.png?prefix=media",
+   "disc": "15% off",
+   "lines": [
+    "VIP Sponsor",
+    "Boutique Empire Linen",
+    "15% off",
+    "3.6",
+    "(10)",
+    "·",
+    "Retail & Shopping",
+    "·",
+    "Dollard-des-Ormeaux"
+   ],
+   "img": "c4_0.png"
+  },
+  {
+   "name": "Boutique Alhidaya",
+   "src": "/api/media/file/business-logo-boutique-alhidaya-707182df77-1.png?prefix=media",
+   "disc": "10% off",
+   "lines": [
+    "Boutique Alhidaya",
+    "10% off",
+    "5.0",
+    "(160)",
+    "·",
+    "Retail & Shopping",
+    "·",
+    "Dollard-des-Ormeaux",
+    "·"
+   ],
+   "img": "c4_1.png"
+  },
+  {
+   "name": "Boutique Takwa",
+   "src": "/api/media/file/business-logo-boutique-takwa-ac7f4ac8f2-1.png?prefix=media",
+   "disc": "10% off",
+   "lines": [
+    "Boutique Takwa",
+    "10% off",
+    "4.7",
+    "(1042)",
+    "·",
+    "Retail & Shopping",
+    "·",
+    "Montréal",
+    "·"
+   ],
+   "img": "c4_2.png"
+  },
+  {
+   "name": "Cabananut - Laval",
+   "src": "/api/media/file/cabananut-e0211f00.webp?prefix=media",
+   "disc": "10% off",
+   "lines": [
+    "Cabananut - Laval",
+    "10% off",
+    "Business details",
+    "·",
+    "Retail & Shopping",
+    "·",
+    "Laval",
+    "·",
+    "·"
+   ],
+   "img": "c4_3.webp"
+  },
+  {
+   "name": "Club Muslimeen",
+   "src": "/api/media/file/club-muslimeen-88afd98a.webp?prefix=media",
+   "disc": "15% off",
+   "lines": [
+    "Club Muslimeen",
+    "15% off",
+    "Business details",
+    "·",
+    "Retail & Shopping",
+    "·",
+    "Online",
+    "·",
+    "·"
+   ],
+   "img": "c4_4.webp"
+  },
+  {
+   "name": "Dignitii Activewear Inc.",
+   "src": "/api/media/file/business-logo-dignitii-activewear-inc-ec2de151f8-1.png?prefix=media",
+   "disc": "15% off",
+   "lines": [
+    "Dignitii Activewear Inc.",
+    "15% off",
+    "Business details",
+    "·",
+    "Retail & Shopping",
+    "·",
+    "Online",
+    "·",
+    "On your entire order"
+   ],
+   "img": "c4_5.png"
+  }
+ ]
+}

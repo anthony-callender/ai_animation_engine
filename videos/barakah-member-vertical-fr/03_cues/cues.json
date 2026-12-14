@@ -1,0 +1,707 @@
+{
+ "meta": {
+  "duration": 39.16,
+  "voice": "../01_voice/voice.mp3",
+  "slug": "barakah-member-vertical-fr",
+  "music": null,
+  "music_gain": 0.25
+ },
+ "cueList": [
+  {
+   "id": "hook",
+   "start": 0.0,
+   "end": 6.36,
+   "phraseEnd": 0.0,
+   "phrase": null,
+   "text": "",
+   "note": "Busy street.",
+   "score": 1.0,
+   "sfx": []
+  },
+  {
+   "id": "unlock",
+   "start": 6.36,
+   "end": 14.88,
+   "phraseEnd": 8.24,
+   "phrase": "Avec Barakah, profitez",
+   "text": "Avec Barakah, profitez",
+   "note": "Partner cards, 150+, price.",
+   "score": 1.0,
+   "sfx": []
+  },
+  {
+   "id": "discover",
+   "start": 14.88,
+   "end": 23.12,
+   "phraseEnd": 16.187,
+   "phrase": "Découvrez les commerces",
+   "text": "Découvrez les commerces",
+   "note": "Phone browsing.",
+   "score": 1.0,
+   "sfx": []
+  },
+  {
+   "id": "present",
+   "start": 23.12,
+   "end": 27.72,
+   "phraseEnd": 24.0,
+   "phrase": "Les membres Barakah",
+   "text": "Les membres Barakah",
+   "note": "Checkout, receipt.",
+   "score": 1.0,
+   "sfx": []
+  },
+  {
+   "id": "charity",
+   "start": 27.72,
+   "end": 34.32,
+   "phraseEnd": 28.24,
+   "phrase": "Et le plus beau",
+   "text": "Et le plus beau",
+   "note": "Give back.",
+   "score": 1.0,
+   "sfx": []
+  },
+  {
+   "id": "outro",
+   "start": 34.32,
+   "end": 39.16,
+   "phraseEnd": 36.48,
+   "phrase": "Économisez plus. Redonnez.",
+   "text": "Économisez plus. Redonnez.",
+   "note": "Logo, CTA, logos.",
+   "score": 1.0,
+   "sfx": []
+  }
+ ],
+ "cues": {
+  "hook": {
+   "id": "hook",
+   "start": 0.0,
+   "end": 6.36,
+   "phraseEnd": 0.0,
+   "phrase": null,
+   "text": "",
+   "note": "Busy street.",
+   "score": 1.0,
+   "sfx": []
+  },
+  "unlock": {
+   "id": "unlock",
+   "start": 6.36,
+   "end": 14.88,
+   "phraseEnd": 8.24,
+   "phrase": "Avec Barakah, profitez",
+   "text": "Avec Barakah, profitez",
+   "note": "Partner cards, 150+, price.",
+   "score": 1.0,
+   "sfx": []
+  },
+  "discover": {
+   "id": "discover",
+   "start": 14.88,
+   "end": 23.12,
+   "phraseEnd": 16.187,
+   "phrase": "Découvrez les commerces",
+   "text": "Découvrez les commerces",
+   "note": "Phone browsing.",
+   "score": 1.0,
+   "sfx": []
+  },
+  "present": {
+   "id": "present",
+   "start": 23.12,
+   "end": 27.72,
+   "phraseEnd": 24.0,
+   "phrase": "Les membres Barakah",
+   "text": "Les membres Barakah",
+   "note": "Checkout, receipt.",
+   "score": 1.0,
+   "sfx": []
+  },
+  "charity": {
+   "id": "charity",
+   "start": 27.72,
+   "end": 34.32,
+   "phraseEnd": 28.24,
+   "phrase": "Et le plus beau",
+   "text": "Et le plus beau",
+   "note": "Give back.",
+   "score": 1.0,
+   "sfx": []
+  },
+  "outro": {
+   "id": "outro",
+   "start": 34.32,
+   "end": 39.16,
+   "phraseEnd": 36.48,
+   "phrase": "Économisez plus. Redonnez.",
+   "text": "Économisez plus. Redonnez.",
+   "note": "Logo, CTA, logos.",
+   "score": 1.0,
+   "sfx": []
+  }
+ },
+ "words": [
+  {
+   "text": "Et",
+   "start": 0.0,
+   "end": 0.06
+  },
+  {
+   "text": "si",
+   "start": 0.08,
+   "end": 0.24
+  },
+  {
+   "text": "chaque",
+   "start": 0.32,
+   "end": 0.4
+  },
+  {
+   "text": "achat",
+   "start": 0.4,
+   "end": 0.704
+  },
+  {
+   "text": "pouvait",
+   "start": 0.768,
+   "end": 1.102
+  },
+  {
+   "text": "vous",
+   "start": 1.12,
+   "end": 1.28
+  },
+  {
+   "text": "aider",
+   "start": 1.3,
+   "end": 1.44
+  },
+  {
+   "text": "à",
+   "start": 1.5,
+   "end": 1.56
+  },
+  {
+   "text": "économiser,",
+   "start": 1.62,
+   "end": 2.32
+  },
+  {
+   "text": "à",
+   "start": 2.4,
+   "end": 2.48
+  },
+  {
+   "text": "accumuler",
+   "start": 2.56,
+   "end": 3.28
+  },
+  {
+   "text": "de",
+   "start": 3.32,
+   "end": 3.4
+  },
+  {
+   "text": "bonnes",
+   "start": 3.44,
+   "end": 3.733
+  },
+  {
+   "text": "actions",
+   "start": 3.76,
+   "end": 4.126
+  },
+  {
+   "text": "et",
+   "start": 4.194,
+   "end": 4.331
+  },
+  {
+   "text": "à",
+   "start": 4.4,
+   "end": 4.48
+  },
+  {
+   "text": "faire",
+   "start": 4.52,
+   "end": 4.7
+  },
+  {
+   "text": "une",
+   "start": 4.72,
+   "end": 4.8
+  },
+  {
+   "text": "différence",
+   "start": 4.88,
+   "end": 5.408
+  },
+  {
+   "text": "dans",
+   "start": 5.456,
+   "end": 5.627
+  },
+  {
+   "text": "votre",
+   "start": 5.653,
+   "end": 5.76
+  },
+  {
+   "text": "communauté?",
+   "start": 5.8,
+   "end": 6.3
+  },
+  {
+   "text": "Avec",
+   "start": 6.36,
+   "end": 7.0
+  },
+  {
+   "text": "Barakah,",
+   "start": 7.04,
+   "end": 7.52
+  },
+  {
+   "text": "profitez",
+   "start": 7.6,
+   "end": 8.24
+  },
+  {
+   "text": "de",
+   "start": 8.28,
+   "end": 8.36
+  },
+  {
+   "text": "rabais",
+   "start": 8.4,
+   "end": 8.693
+  },
+  {
+   "text": "exclusifs",
+   "start": 8.72,
+   "end": 9.3
+  },
+  {
+   "text": "dans",
+   "start": 9.36,
+   "end": 9.56
+  },
+  {
+   "text": "plus",
+   "start": 9.6,
+   "end": 9.84
+  },
+  {
+   "text": "de",
+   "start": 9.86,
+   "end": 9.9
+  },
+  {
+   "text": "150",
+   "start": 9.92,
+   "end": 10.56
+  },
+  {
+   "text": "commerces",
+   "start": 10.58,
+   "end": 10.933
+  },
+  {
+   "text": "musulmans",
+   "start": 10.96,
+   "end": 11.44
+  },
+  {
+   "text": "et",
+   "start": 11.48,
+   "end": 11.56
+  },
+  {
+   "text": "locaux,",
+   "start": 11.6,
+   "end": 11.96
+  },
+  {
+   "text": "partout",
+   "start": 12.0,
+   "end": 12.53
+  },
+  {
+   "text": "en",
+   "start": 12.56,
+   "end": 12.613
+  },
+  {
+   "text": "ville,",
+   "start": 12.64,
+   "end": 12.968
+  },
+  {
+   "text": "pour",
+   "start": 12.992,
+   "end": 13.36
+  },
+  {
+   "text": "seulement",
+   "start": 13.38,
+   "end": 13.813
+  },
+  {
+   "text": "quelques",
+   "start": 13.84,
+   "end": 14.16
+  },
+  {
+   "text": "dollars",
+   "start": 14.18,
+   "end": 14.38
+  },
+  {
+   "text": "par",
+   "start": 14.4,
+   "end": 14.56
+  },
+  {
+   "text": "mois!",
+   "start": 14.64,
+   "end": 14.84
+  },
+  {
+   "text": "Découvrez",
+   "start": 14.88,
+   "end": 15.653
+  },
+  {
+   "text": "les",
+   "start": 15.68,
+   "end": 15.84
+  },
+  {
+   "text": "commerces",
+   "start": 15.88,
+   "end": 16.187
+  },
+  {
+   "text": "locaux",
+   "start": 16.24,
+   "end": 16.48
+  },
+  {
+   "text": "depuis",
+   "start": 16.52,
+   "end": 16.8
+  },
+  {
+   "text": "votre",
+   "start": 16.84,
+   "end": 17.04
+  },
+  {
+   "text": "téléphone,",
+   "start": 17.08,
+   "end": 17.616
+  },
+  {
+   "text": "et",
+   "start": 17.664,
+   "end": 17.76
+  },
+  {
+   "text": "trouvez",
+   "start": 18.12,
+   "end": 18.4
+  },
+  {
+   "text": "des",
+   "start": 18.48,
+   "end": 18.56
+  },
+  {
+   "text": "offres",
+   "start": 18.64,
+   "end": 18.88
+  },
+  {
+   "text": "exclusives",
+   "start": 19.0,
+   "end": 19.52
+  },
+  {
+   "text": "dans",
+   "start": 19.56,
+   "end": 19.68
+  },
+  {
+   "text": "une",
+   "start": 19.76,
+   "end": 19.92
+  },
+  {
+   "text": "foule",
+   "start": 20.0,
+   "end": 20.16
+  },
+  {
+   "text": "de",
+   "start": 20.24,
+   "end": 20.32
+  },
+  {
+   "text": "catégories,",
+   "start": 20.4,
+   "end": 21.04
+  },
+  {
+   "text": "pour",
+   "start": 21.12,
+   "end": 21.2
+  },
+  {
+   "text": "économiser",
+   "start": 21.4,
+   "end": 22.0
+  },
+  {
+   "text": "tous",
+   "start": 22.053,
+   "end": 22.16
+  },
+  {
+   "text": "les",
+   "start": 22.2,
+   "end": 22.24
+  },
+  {
+   "text": "jours.",
+   "start": 22.32,
+   "end": 23.04
+  },
+  {
+   "text": "Les",
+   "start": 23.12,
+   "end": 23.2
+  },
+  {
+   "text": "membres",
+   "start": 23.253,
+   "end": 23.44
+  },
+  {
+   "text": "Barakah",
+   "start": 23.52,
+   "end": 24.0
+  },
+  {
+   "text": "n'ont",
+   "start": 24.027,
+   "end": 24.16
+  },
+  {
+   "text": "qu'à",
+   "start": 24.2,
+   "end": 24.32
+  },
+  {
+   "text": "présenter",
+   "start": 24.4,
+   "end": 24.72
+  },
+  {
+   "text": "leur",
+   "start": 24.8,
+   "end": 24.88
+  },
+  {
+   "text": "carte",
+   "start": 24.96,
+   "end": 25.2
+  },
+  {
+   "text": "Barakah",
+   "start": 25.28,
+   "end": 25.6
+  },
+  {
+   "text": "à",
+   "start": 25.64,
+   "end": 25.68
+  },
+  {
+   "text": "la",
+   "start": 25.72,
+   "end": 25.76
+  },
+  {
+   "text": "caisse,",
+   "start": 25.84,
+   "end": 26.4
+  },
+  {
+   "text": "et",
+   "start": 26.44,
+   "end": 26.48
+  },
+  {
+   "text": "ils",
+   "start": 26.56,
+   "end": 26.64
+  },
+  {
+   "text": "économisent.",
+   "start": 26.72,
+   "end": 27.68
+  },
+  {
+   "text": "Et",
+   "start": 27.72,
+   "end": 27.76
+  },
+  {
+   "text": "le",
+   "start": 27.84,
+   "end": 27.92
+  },
+  {
+   "text": "plus",
+   "start": 28.0,
+   "end": 28.08
+  },
+  {
+   "text": "beau",
+   "start": 28.12,
+   "end": 28.24
+  },
+  {
+   "text": "dans",
+   "start": 28.28,
+   "end": 28.4
+  },
+  {
+   "text": "tout",
+   "start": 28.48,
+   "end": 28.56
+  },
+  {
+   "text": "ça?",
+   "start": 28.64,
+   "end": 28.8
+  },
+  {
+   "text": "Votre",
+   "start": 29.12,
+   "end": 29.28
+  },
+  {
+   "text": "abonnement",
+   "start": 29.36,
+   "end": 29.68
+  },
+  {
+   "text": "Barakah",
+   "start": 29.76,
+   "end": 30.24
+  },
+  {
+   "text": "aide",
+   "start": 30.28,
+   "end": 30.4
+  },
+  {
+   "text": "à",
+   "start": 30.48,
+   "end": 30.56
+  },
+  {
+   "text": "soutenir",
+   "start": 30.613,
+   "end": 30.88
+  },
+  {
+   "text": "des",
+   "start": 30.96,
+   "end": 31.04
+  },
+  {
+   "text": "projets",
+   "start": 31.12,
+   "end": 31.36
+  },
+  {
+   "text": "jeunesse",
+   "start": 31.4,
+   "end": 31.76
+  },
+  {
+   "text": "locaux,",
+   "start": 31.84,
+   "end": 32.32
+  },
+  {
+   "text": "grâce",
+   "start": 32.4,
+   "end": 32.64
+  },
+  {
+   "text": "à",
+   "start": 32.68,
+   "end": 32.72
+  },
+  {
+   "text": "une",
+   "start": 32.76,
+   "end": 32.8
+  },
+  {
+   "text": "charité",
+   "start": 32.88,
+   "end": 33.28
+  },
+  {
+   "text": "continue.",
+   "start": 33.36,
+   "end": 34.24
+  },
+  {
+   "text": "Économisez",
+   "start": 34.32,
+   "end": 34.88
+  },
+  {
+   "text": "plus.",
+   "start": 35.08,
+   "end": 35.6
+  },
+  {
+   "text": "Redonnez.",
+   "start": 35.72,
+   "end": 36.48
+  },
+  {
+   "text": "Joignez-vous",
+   "start": 36.56,
+   "end": 36.96
+  },
+  {
+   "text": "à",
+   "start": 37.0,
+   "end": 37.04
+  },
+  {
+   "text": "Barakah",
+   "start": 37.12,
+   "end": 37.6
+  },
+  {
+   "text": "dès",
+   "start": 37.64,
+   "end": 37.76
+  },
+  {
+   "text": "aujourd'hui!",
+   "start": 37.84,
+   "end": 38.56
+  }
+ ]
+}
